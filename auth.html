@@ -1,0 +1,167 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+    <title>NexGen Surveillance Ltd - Authentication</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="./image/nexgen__2.png">
+<script src="analytics.js" defer></script>
+</head>
+<body>
+<header>
+    <button class="menu-toggle" type="button" onclick="toggleMenu()" aria-label="Open navigation menu" aria-expanded="false">&#9776;</button>
+    <div class="logo">
+        <img src="./image/nexgen__2.png" alt="NexGen Surveillance Logo">
+        <strong>NexGen Surveillance Ltd</strong>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <div class="dropdown">
+            <a href="" class="dropbtn">Services</a>
+            <div class="dropdown-content">
+                <a href="AlarmSystems.html">Alarm Systems</a>
+                <a href="AccessControl.html">Access Control</a>
+                <a href="CCTVInstallation.html">CCTV Installation</a>
+                <a href="NetworkInfrastructure.html">Network Infrastructure</a>
+                <a href="Remote.html">Remote Monitoring</a>
+                <a href="SecuritySystem.html">Security Systems</a>
+            </div>
+        </div>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Account Access</h1>
+    <p>Login, create an account, or reset your password.</p>
+</section>
+
+<section class="section auth-page">
+    <div class="auth-shell">
+        <div class="auth-tabs">
+            <button type="button" class="auth-tab is-active" data-target="login-panel">Login</button>
+            <button type="button" class="auth-tab" data-target="signup-panel">Sign Up</button>
+            <button type="button" class="auth-tab" data-target="forgot-panel">Forgot Password</button>
+        </div>
+       
+        <div id="login-panel" class="auth-panel is-active">
+            <h2>Login</h2>
+            <form id="login-form" class="auth-form">
+                <label for="login-username">Username or Email</label>
+                <input id="login-username" type="text" name="username" required>
+
+                <label for="login-password">Password</label>
+                <input id="login-password" type="password" name="password" required>
+
+                <button type="submit">Login</button>
+            </form>
+            <p id="login-status" class="auth-status" aria-live="polite"></p>
+        </div>
+
+        <div id="signup-panel" class="auth-panel">
+            <h2>Create Account</h2>
+            <form id="signup-form" class="auth-form">
+                <label for="signup-username">Username</label>
+                <input id="signup-username" type="text" name="username" minlength="3" required>
+
+                <label for="signup-email">Email</label>
+                <input id="signup-email" type="email" name="email" required>
+
+                <label for="signup-password">Password</label>
+                <input id="signup-password" type="password" name="password" minlength="6" required>
+
+                <button type="submit">Sign Up</button>
+            </form>
+            <p id="signup-status" class="auth-status" aria-live="polite"></p>
+        </div>
+
+        <div id="forgot-panel" class="auth-panel">
+            <h2>Forgot Password</h2>
+            <form id="forgot-form" class="auth-form">
+                <label for="forgot-email">Email</label>
+                <input id="forgot-email" type="email" name="email" required>
+                <button type="submit">Send Reset Link</button>
+            </form>
+            <p id="forgot-status" class="auth-status" aria-live="polite"></p>
+        </div>
+        
+        <div id="reset-panel" class="auth-panel">
+            <h2>Set New Password</h2>
+            <form id="reset-form" class="auth-form">
+                <input id="reset-token" type="hidden" name="token">
+
+                <label for="reset-password">New Password</label>
+                <input id="reset-password" type="password" name="newPassword" minlength="6" required>
+
+                <button type="submit">Update Password</button>
+            </form>
+            <p id="reset-status" class="auth-status" aria-live="polite"></p>
+        </div>
+    </div>
+</section>
+
+<footer>
+  <div class="footer-main">
+    <div class="footer-brand">
+      <div class="logo">
+        <img src="./image/nexgen__2.png" alt="NexGen Surveillance Logo">
+        <strong>NexGen Surveillance Ltd</strong>
+      </div>
+      <p>Securing what matters most. Professional CCTV installation and smart surveillance for homes, businesses, and institutions.</p>
+      <div class="socials">
+        <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-btn"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="CCTVInstallation.html">CCTV Installation</a></li>
+        <li><a href="Remote.html">Remote Monitoring</a></li>
+        <li><a href="AccessControl.html">Access Control</a></li>
+        <li><a href="AlarmSystems.html">Alarm Systems</a></li>
+        <li><a href="NetworkInfrastructure.html">Network Infrastructure</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="about.html">Our Mission</a></li>
+        <li><a href="about.html">Our Values</a></li>
+        <li><a href="about.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> NexGen Surveillance. All Rights Reserved.</p>
+    <div class="footer-links">
+      <a href="Policy.html">Privacy Policy</a>
+      <a href="Policy.html">Terms of Service</a>
+      <a href="Policy.html">Cookie Policy</a>
+    </div>
+  </div>
+</footer>
+
+<script src="slide.js"></script>
+<script src="auth-page.js"></script>
+<script src="auth.js"></script>
+<script src="logout.js"></script>
+</body>
+</html>
+
+
+
+
+
